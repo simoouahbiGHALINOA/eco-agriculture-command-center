@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-agriculture-command-center",
+  "iv": "ey5AwTt4STCL1aTF",
+  "authTag": "GgPTUE5Ppp1yXbcZlfPImA",
+  "ciphertext": "bQwvzAZRwbclvBeco07Ovx9upZtsZOiWfn81fsp_CKHlQKlpWQrU_a6GBMk43XbNu0MUZgTigRpjEQ2rljNFST6rWDNpldV_RYP9mfP4wR0DCUUvF31DEf1ASRAgyBtkKhHvO7uEcgivDAhYOgEv6F4BxqBkQKaNw2NzSYvIIApA2O0fza9hGLjyPsQDSOnUuEBRhHm9ozUksMWME2_hSQ-SWIVmHFylxLP7GNTj3mLJFck9kvhM5hxlRwLGR7wmy2War5vf8SvtH2wJIyMZB_dv-hO1BYkfAlqnjhBmZobLA3pl2bMffdDIrq1Br_HMr3Gaf6643zGRAqiPTrk-gMHmipf2LU_oz05jXeIYYcAJsKrcbPgFMPwpv14kTIvFKLxTd9-JtUFD0-BaS_Nb4SAAabEL_TL3rZ1vCDZzuNiMzOcJdfhQggvAHMlDzieYJo1urlhCj36Zpbvs65De-38U3jz1fsBLkpiV1f3IbJtqY36bbpOzuaCjQ4Wk26XRivLBdRp5Xq4_NHQBMBkFz2-TOlL20zjKMhX4yL3l0XkdWmXYXLvkr-D9DrNgaKbS5Jb32wf2Py2dX4R0AN9yyskZ2KWFo1IwRLNOWj8vkhR9PhfRdv4p_F_M-D9SZKgcPGeqnvOC4oSp89GAGGmcXUHq_9LMDNdfbNkK-s_dvMHETh4-jgD-OqrdYFb9oaLQkUXN8bided8dnEOsp208ulHCi0_q-lWQIqQUA6hm50Z6adNJzQAT1ab-vf3pCY5LQMJMUXT-KlN5pHtEDk28KQ",
+  "encryptedAt": "2026-12-11T05:01:35.169Z"
+}
