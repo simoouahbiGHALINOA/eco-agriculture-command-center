@@ -461,9 +461,14 @@ NEXT to: Ghali and Noa
 
 <!-- Account verification: simoouahbiGHALINOA -->
 
+<!-- ECO-SYS PROFILE START -->
+## 🌾 Agriculture Command Center
 
+**About 🌽:** ECO-SYS Agriculture project focused on operational command-center 🎛️ work, maintained in a dedicated repository.
 
+📊 **Website:** [https://simoouahbighalinoa.github.io/eco-agriculture-command-center/](https://simoouahbighalinoa.github.io/eco-agriculture-command-center/)
 
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🧅
 
-
-
+🦦 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
